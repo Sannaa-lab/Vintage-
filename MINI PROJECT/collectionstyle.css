@@ -1,0 +1,92 @@
+body{
+font-family: Georgia, serif;
+margin:0;
+background:#fdf6e3;
+color:#4b3a2f;
+}
+
+header{
+background:#e9d8c6;
+padding:15px 0;
+}
+
+.container{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:20px;
+}
+
+nav a{
+text-decoration:none;
+color:#4b3a2f;
+font-weight:bold;
+}
+
+.products{
+text-align:center;
+padding:50px 20px;
+}
+
+.products h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+gap:30px;
+width:90%;
+margin:auto;
+}
+
+.product{
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+border-radius:8px;
+}
+
+.product h3{
+margin:10px 0;
+}
+
+.price{
+color:#a65c3a;
+font-weight:bold;
+font-size:18px;
+}
+
+button{
+background:#a67855;
+color:white;
+border:none;
+padding:10px 15px;
+margin-top:10px;
+cursor:pointer;
+border-radius:5px;
+}
+
+button:hover{
+background:#7a543a;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#e9d8c6;
+margin-top:40px;
+}
